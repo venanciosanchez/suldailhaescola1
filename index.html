@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sul da Ilha Música - Aprenda música com qualidade profissional. Método moderno, professores qualificados e evolução real.">
+    <title>Sul da Ilha Música | Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;600;800;900&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SVG Filter to perfectly clip out the black background from the logo -->
+    <svg style="width:0; height:0; position:absolute; pointer-events:none;">
+        <filter id="remove-dark-bg">
+            <feColorMatrix type="matrix" values="
+                1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                3 0 0 0 -0.3" />
+        </filter>
+    </svg>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+
+    <!-- Ambient Background Blobs -->
+    <div class="ambient-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo-wrapper" data-hover>
+                <img src="logo.jpg" alt="Logo" class="logo-img">
+                <div class="logo-text-stack">
+                    <span class="logo-main">Sul da Ilha</span>
+                    <span class="logo-sub">ESCOLA DE MÚSICA</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#sobre" data-hover>Sobre</a></li>
+                <li><a href="#cursos" data-hover>Cursos</a></li>
+                <li><a href="#experiencia" data-hover>Experiência</a></li>
+                <li><a href="#depoimentos" data-hover>Depoimentos</a></li>
+            </ul>
+            <a href="https://wa.me/5548991842617?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" class="btn btn-outline nav-cta hover-magnetic" data-hover>Falar Conosco</a>
+            <button class="mobile-menu-btn"><i class="ph ph-list"></i></button>
+        </div>
+    </nav>
+    <!-- Wrapper for Hero and Sobre -->
+    <div class="top-bg-wrapper">
+        <div class="hero-bg"></div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="reveal-text">
+                <h1 class="hero-title" style="color: #ffffff;">Aprenda música com quem <br><span class="text-gradient">vive disso.</span></h1>
+            </div>
+            <div class="reveal-fade delay-1">
+                <p class="hero-subtitle" style="color: #ffffff;">Método moderno, professores qualificados e evolução real. A melhor estrutura para você dominar seu instrumento.</p>
+            </div>
+            <div class="hero-actions reveal-fade delay-2">
+                <a href="https://wa.me/5548991842617?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" class="btn btn-primary btn-large btn-glow hover-magnetic" data-hover>
+                    <span>AGENDAR AULA EXPERIMENTAL</span>
+                </a>
+            </div>
+            
+            <div class="hero-badges reveal-fade delay-3">
+                <div class="badge floating" style="--float-delay: 0s"><i class="ph ph-buildings"></i> Ambiente profissional</div>
+                <div class="badge floating" style="--float-delay: 1s"><i class="ph ph-chalkboard-teacher"></i> Professores experientes</div>
+                <div class="badge floating" style="--float-delay: 2s"><i class="ph ph-student"></i> Ensino personalizado</div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </div>
+    </header>
+
+
+
+    <!-- Sobre Section -->
+    <section class="about section" id="sobre">
+        <div class="about-overlay"></div>
+        <div class="container about-grid">
+            <div class="about-text scroll-reveal">
+                <h2 class="section-title">Uma escola feita para quem <span class="text-gradient">leva música a sério.</span></h2>
+                <p class="lead-text">Seja você um iniciante buscando os primeiros acordes ou um músico avançado querendo aperfeiçoamento, nosso ambiente foi criado para inspirar. A junção perfeita entre tecnologia, conforto e arte.</p>
+                <div class="modern-stats">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="5">0</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="100">0</h3>
+                        <p>Alunos Ativos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Foco no Aluno</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-wrapper scroll-reveal-right">
+                <div class="about-image hover-scale" id="video-container">
+                    <video id="native-video" width="100%" height="100%" playsinline preload="metadata" style="object-fit: cover; border-radius: 20px; outline: none;">
+                        <source src="video.mp4.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="glass-card floating" id="play-video-btn" style="cursor: pointer;">
+                    <i class="ph ph-play-circle animated-icon"></i>
+                    <div>
+                        <strong>Aulas Práticas</strong>
+                        <span>Desde o primeiro dia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div> <!-- End top-bg-wrapper -->
+
+    <!-- Wrapper for background across Cursos and Diferenciais -->
+    <div class="shared-bg-wrapper">
+        <div class="shared-bg"></div>
+        <div class="shared-overlay"></div>
+
+        <!-- Cursos Section -->
+        <section class="courses section" id="cursos">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title text-center">Encontre o seu <span class="text-gradient">instrumento.</span></h2>
+                <p class="section-subtitle" style="color: #ffffff; white-space: nowrap; max-width: 100%; text-align: center; width: 100%;">Aulas práticas e teóricas para todos os níveis, em um ambiente projetado para sua evolução.</p>
+            </div>
+            <div class="courses-grid staggered-list">
+                <!-- Cards have 3D tilt effect in JS -->
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-guitar instrument-icon"></i>
+                        <h3>Violão</h3>
+                        <p>Aprenda acordes, ritmos e solos com repertório adaptado ao seu gosto.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-guitar instrument-icon"></i>
+                        <h3>Guitarra</h3>
+                        <p>Domine técnicas, timbres, improvisação e os segredos da guitarra elétrica.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-piano-keys instrument-icon"></i>
+                        <h3>Piano</h3>
+                        <p>Leitura, técnica e expressão musical no instrumento mais completo.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-music-notes instrument-icon"></i>
+                        <h3>Teclado</h3>
+                        <p>Explore timbres, arranjos e ritmos diversos com teclados modernos.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <svg class="instrument-icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 13c4.97 0 9-1.34 9-3s-4-3-9-3-9 1.34-9 3 4 3 9 3z"></path>
+                            <path d="M21 10v6c0 1.66-4 3-9 3s-9-1.34-9-3v-6"></path>
+                        </svg>
+                        <h3>Bateria</h3>
+                        <p>Desenvolva coordenação, tempo, grooves e viradas em vários estilos.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-microphone-stage instrument-icon"></i>
+                        <h3>Canto</h3>
+                        <p>Técnica vocal, respiração e performance para encontrar sua voz.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-guitar instrument-icon"></i>
+                        <h3>Cavaquinho</h3>
+                        <p>Domine o ritmo das rodas de samba! Do zero ao swing malandro, técnicas práticas para você ser a alma da festa.</p>
+                    </div>
+                </div>
+                <div class="course-card tilt-card" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <i class="ph ph-speaker-hifi instrument-icon"></i>
+                        <h3>Baixo</h3>
+                        <p>Grooves, linhas marcantes e compreensão harmônica profunda.</p>
+                    </div>
+                </div>
+                <!-- Destaques -->
+                <div class="course-card tilt-card wide" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content flex-row">
+                        <i class="ph ph-speaker-high instrument-icon"></i>
+                        <div>
+                            <h3>Violino</h3>
+                            <p>Técnica de arco, postura, afinação e expressividade musical sofisticada.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-card tilt-card wide" data-hover>
+                    <div class="card-glow"></div>
+                    <div class="card-content flex-row">
+                        <i class="ph ph-baby instrument-icon"></i>
+                        <div>
+                            <h3>Musicalização Infantil</h3>
+                            <p>O primeiro contato com a música de forma lúdica, criativa e enriquecedora.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="features section" id="diferenciais" style="padding-bottom: 10rem;">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title text-center" style="color: #ffffff;">Nossos <span class="text-gradient">diferenciais.</span></h2>
+            </div>
+            <div class="features-grid staggered-list">
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-play-circle"></i></div>
+                    <h3>Aprendizado desde a Primeira Aula</h3>
+                    <p>Você já toca música desde a primeira aula.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-rocket-launch"></i></div>
+                    <h3>Método Atual</h3>
+                    <p>Chega de teoria chata! Com nosso método 100% prático, você acelera meses de evolução em apenas poucas semanas.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-playlist"></i></div>
+                    <h3>Aulas Adaptadas ao Seu Estilo Musical</h3>
+                    <p>Aprenda tocando suas músicas favoritas desde o início.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-coffee"></i></div>
+                    <h3>Espaço aconchegante</h3>
+                    <p>Sinta-se em casa. Um ambiente totalmente imersivo e equipado com instrumentos de primeiríssima linha à sua disposição.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-clock"></i></div>
+                    <h3>Flexibilidade</h3>
+                    <p>A falta de tempo não é desculpa! Horários moldáveis à sua rotina para você evoluir sem estresse e sem amarras.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-trend-up"></i></div>
+                    <h3>Acompanhamento Individual da Evolução do Aluno</h3>
+                    <p>Acompanhamos sua evolução com metas claras e feedback contínuo.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-users-three"></i></div>
+                    <h3>Especialistas</h3>
+                    <p>Não perca tempo com amadores. Seja guiado por músicos profissionais que dominam os palcos e conhecem os atalhos reais.</p>
+                </div>
+                <div class="feature-item glass-panel">
+                    <div class="icon-box"><i class="ph ph-user-focus"></i></div>
+                    <h3>Personalização</h3>
+                    <p>Mande o script! Construímos do absoluto zero um caminho de aprendizado desenhado exclusivamente para o seu estilo de vida.</p>
+                </div>
+                <div class="feature-item glass-panel feature-wide">
+                    <div class="feature-flex">
+                        <div class="icon-box glow"><i class="ph ph-waveform"></i></div>
+                        <div>
+                            <h3>Gravações em Estúdio Exclusivo</h3>
+                            <p>Grave seu progresso com altíssima qualidade de áudio para registrar sua jornada e preparar seu material profissional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div> <!-- End shared-bg-wrapper -->
+
+    <!-- Wrapper for Experiencia and Depoimentos usando foto hero de fundo com limites -->
+    <div class="bottom-bg-wrapper">
+        <div class="bottom-bg"></div>
+        <div class="bottom-overlay"></div>
+
+    <!-- Experiencia -->
+    <section class="experience section" id="experiencia" style="padding-top: 10rem;">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title text-center">Conheça nosso <span class="text-gradient">espaço.</span></h2>
+            </div>
+            
+            <div class="gallery-wrapper scroll-reveal">
+                <!-- Track scrolling horizontally inside wrapper natively / modern CSS -->
+                <div class="gallery-scroller">
+                    <div class="g-item img-1 hover-zoom" data-hover></div>
+                    <div class="g-item img-2 hover-zoom" data-hover></div>
+                    <div class="g-item img-3 hover-zoom" data-hover></div>
+                    <div class="g-item img-4 hover-zoom" data-hover></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="testimonials section" id="depoimentos" style="padding-bottom: 20rem;">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">A experiência de quem <span class="text-gradient">já começou.</span></h2>
+            </div>
+            
+            <div class="testimonial-carousel scroll-reveal">
+                <div class="testimonial-track">
+                    <!-- Cards are injected and animated in JS -->
+                    <div class="testimonial-card active-card glass-panel">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="quote-text">"Evolução absurda. Em poucos meses aprendi mais do que em anos tentando sozinho. Estrutura impecável."</p>
+                        <div class="t-author">
+                            <div class="stars text-accent"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            <strong>Thiago M.</strong>
+                            <span>Aluno de Guitarra</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="quote-text">"O ambiente te faz querer ser melhor. Profissionais incríveis que tratam cada aluno como único."</p>
+                        <div class="t-author">
+                            <div class="stars text-accent"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            <strong>Mariana S.</strong>
+                            <span>Aluna de Canto</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="quote-text">"Passei anos tentando aprender pelo YouTube e pegando vícios errados. A didática prática da escola destravou a minha evolução em semanas! Vale cada centavo."</p>
+                        <div class="t-author">
+                            <div class="stars text-accent"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            <strong>Carlos V.</strong>
+                            <span>Aluno de Violão</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="quote-text">"O diferencial é sem dúvidas sair tocando as músicas que eu gosto na primeira aula. Professores excelentes que entendem o seu tempo e o seu estilo musical."</p>
+                        <div class="t-author">
+                            <div class="stars text-accent"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            <strong>Juliana R.</strong>
+                            <span>Aluna de Teclado</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel">
+                        <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                        <p class="quote-text">"Matriculei meu filho na musicalização infantil e o resultado foi maravilhoso. A infraestrutura e as salas bem equipadas o deixam extremamente motivado."</p>
+                        <div class="t-author">
+                            <div class="stars text-accent"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></div>
+                            <strong>Rafael C.</strong>
+                            <span>Pai de Aluno</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <button class="c-btn prev-btn hover-magnetic" data-hover><i class="ph ph-arrow-left"></i></button>
+                    <button class="c-btn next-btn hover-magnetic" data-hover><i class="ph ph-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div> <!-- End bottom-bg-wrapper -->
+
+    <!-- Final CTA -->
+    <section class="final-cta section">
+        <div class="cta-bg-effect"></div>
+        <div class="container cta-content scroll-reveal">
+            <h2 class="gigantic-title">TRANSFORME</h2>
+            <h2 class="gigantic-title outline-title">SUA PAIXÃO.</h2>
+            <p class="section-subtitle mt-4" style="color: #ffffff;">Estamos prontos para mostrar o seu potencial.</p>
+            <a href="https://wa.me/5548991842617?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20aula%20experimental." target="_blank" class="btn btn-primary btn-large btn-glow mt-4 hover-magnetic" data-hover>
+                <span>COMEÇAR AGORA</span> <i class="ph ph-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="f-brand">
+                    <a href="#" class="logo-wrapper">
+                        <img src="logo.jpg" alt="Logo" class="logo-img">
+                        <div class="logo-text-stack">
+                            <span class="logo-main">Sul da Ilha</span>
+                            <span class="logo-sub">ESCOLA DE MÚSICA</span>
+                        </div>
+                    </a>
+                    <p>Inspirando e ensinando com excelência desde o primeiro toque.</p>
+                </div>
+                <div class="f-links">
+                    <h4 class="text-accent mb-2">Local</h4>
+                    <p style="color: #ffffff;"><i class="ph ph-map-pin"></i> Florianópolis, Rio Tavares.</p>
+                </div>
+                <div class="f-links">
+                    <h4 class="text-accent mb-2">Contato</h4>
+                    <p><i class="ph ph-phone"></i> (48) 99184-2617</p>
+                    <a href="https://wa.me/5548991842617" class="footer-hover" data-hover><i class="ph ph-whatsapp-logo"></i> Chamar no WhatsApp</a>
+                    <a href="#" class="footer-hover" data-hover><i class="ph ph-instagram-logo"></i> @suldailhamusica</a>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Sul da Ilha Escola de Música.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
